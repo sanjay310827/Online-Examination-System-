@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040368
+# Name: SANJAY A
+# Date: 01.12.2026
 
 
 # AIM:
@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1535" height="863" alt="image" src="https://github.com/user-attachments/assets/ca55c88a-4999-4f71-a66d-a159521b89d4" />
 
 
 
@@ -59,12 +60,19 @@ Create detailed charts that…
 
 
 
+<img width="1527" height="823" alt="image" src="https://github.com/user-attachments/assets/44434342-7b46-4c27-859f-c4b105210cdc" />
+
+
+
 # COMMUNICTION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+
+
+<img width="1524" height="802" alt="image" src="https://github.com/user-attachments/assets/e75036d7-3504-48c7-bb16-8c080bd392d1" />
 
 
 
@@ -78,6 +86,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1522" height="804" alt="image" src="https://github.com/user-attachments/assets/81e50b07-c7d1-4b5c-b8bf-d5f7c94d07be" />
 
 
 
@@ -94,6 +103,9 @@ Activity diagrams present a number of benefits to users. Consider creating an ac
 Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
+
+
+<img width="1532" height="819" alt="image" src="https://github.com/user-attachments/assets/34e14744-fb05-47d3-8f1d-df0b51ce8553" />
 
 
 
@@ -118,6 +130,7 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
+<img width="1520" height="805" alt="image" src="https://github.com/user-attachments/assets/4aa538df-9b1b-46f6-8a26-4d3845773ee6" />
 
 
 
